@@ -18,3 +18,4 @@ How to create an image
 4. Go to Wiki
 5. Edit the page
 6. Insert the URL reference to the image
+![Landscape image of Llandudno](https://github.com/AnnieBlodwyn/user-assistance-test/blob/main/llandudno.jpg)
